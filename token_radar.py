@@ -10,7 +10,7 @@ API = "https://api.dexscreener.com/latest/dex/tokens/{addr}"
 
 def fetch(addr):
     req = urllib.request.Request(API.format(addr=addr),
-                                 headers={"User-Agent": "token-radar/0.1"})
+                                 headers={"User-Agent": "token-radar/1.0.0"})
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.load(r)
 
